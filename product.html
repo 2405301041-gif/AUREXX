@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essential Boxy Tee | GenZ Apparel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo"><a href="index.html">GZ.</a></div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="product.html">Trending</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user"></i>
+            <div style="position:relative;">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Sliding Cart -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <i class="fas fa-times cart-close" id="cartClose"></i>
+        </div>
+        <div class="cart-body">
+            <p>Your cart is looking a little empty.</p>
+        </div>
+        <div class="cart-footer">
+            <button class="btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-details">
+        
+        <div class="product-gallery reveal">
+            <div class="thumbnail-list">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=2000&auto=format&fit=crop" class="active" alt="Thumb 1">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=2000&auto=format&fit=crop" alt="Thumb 2">
+                <img src="https://images.unsplash.com/photo-1574180566232-aaad1b5b8450?q=80&w=2000&auto=format&fit=crop" alt="Thumb 3">
+            </div>
+            <div class="main-image">
+                <img id="mainProductImage" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=2000&auto=format&fit=crop" alt="Main Product">
+            </div>
+        </div>
+
+        <div class="product-info-detail reveal">
+            <h1>Essential Boxy Tee</h1>
+            <span class="price">$35.00</span>
+            
+            <p>The perfect everyday tee, elevated. Crafted from premium 280GSM heavyweight cotton with a relaxed, boxy fit that drapes perfectly. Drop shoulders and a tight rib neckline complete the modern silhouette.</p>
+
+            <div class="size-selector">
+                <h4>Select Size</h4>
+                <div class="sizes">
+                    <button class="size-btn">S</button>
+                    <button class="size-btn active">M</button>
+                    <button class="size-btn">L</button>
+                    <button class="size-btn">XL</button>
+                </div>
+            </div>
+
+            <button class="btn add-to-cart-btn"><span>Add to Cart</span></button>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-title">
+                        <span>Details</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-title">
+                        <span>Shipping & Returns</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom:20px;">GZ.</div>
+                <p>Defining men's streetwear for the modern generation.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Bottoms</a></li>
+                    <li><a href="#">Outerwear</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Socials</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GenZ Apparel. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

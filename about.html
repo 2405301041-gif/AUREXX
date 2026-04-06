@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | GenZ Apparel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo"><a href="index.html">GZ.</a></div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="product.html">Trending</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user"></i>
+            <div style="position:relative;">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Sliding Cart -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <i class="fas fa-times cart-close" id="cartClose"></i>
+        </div>
+        <div class="cart-body">
+            <p>Your cart is looking a little empty.</p>
+        </div>
+        <div class="cart-footer">
+            <button class="btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="reveal">
+            <h1>Our Story</h1>
+            <p style="color:var(--color-bg); font-size:1.2rem; max-width:600px; margin: 0 auto;">Redefining modern streetwear.</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section>
+        <div class="about-content reveal" style="margin-bottom: 80px;">
+            <div class="about-text">
+                <h2>The Vision</h2>
+                <p>Born out of a desire for premium, aesthetic-driven menswear that doesn't compromise on comfort. GZ Apparel blends high-fashion silhouettes with everyday street styling.</p>
+                <p>We source the finest fabrics globally to create pieces that feel as luxurious as they look. Minimal branding, maximum impact.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1520367288098-eb09a807d9f6?q=80&w=2000&auto=format&fit=crop" alt="Brand Vision">
+            </div>
+        </div>
+        
+        <div class="about-content reveal">
+            <div class="about-text">
+                <h2>Our Aesthetic</h2>
+                <p>Rooted in neutral tones, relaxed fits, and a relentless attention to detail. We believe that true luxury lies in simplicity. Our collections are designed to be timeless, versatile, and unapologetically bold.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1510363297312-d0408542b473?q=80&w=2000&auto=format&fit=crop" alt="Aesthetic">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom:20px;">GZ.</div>
+                <p>Defining men's streetwear for the modern generation.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">T-Shirts</a></li>
+                    <li><a href="#">Bottoms</a></li>
+                    <li><a href="#">Outerwear</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Socials</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GenZ Apparel. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
